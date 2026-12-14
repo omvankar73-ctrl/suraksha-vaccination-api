@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+
+# Local databases and their SQLite journals
+*.sqlite
+*.sqlite3
+*.db
+*-journal
+
+# Secrets and local-only settings
+.env
+.env.*
+!.env.example
+local_settings.py
+local_secrets.py
+secrets/
+*.pem
+*.key
+
+# Virtual environments
+venv/
+myenv/
+.venv/
+env/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
